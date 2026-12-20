@@ -5,5 +5,5 @@
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ethanpalosh)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0E0E0E?style=for-the-badge)](https://www.ethanpalosh.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-E9E9E9?style=for-the-badge)](https://www.ethanpalosh.com)
 
