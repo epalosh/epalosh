@@ -2,7 +2,6 @@
 
 
 <br>
-<br>
 
 <div>
   <a href="https://www.ethanpalosh.com"><img align="left" src="https://img.shields.io/badge/Portfolio-E9E9E9?style=for-the-badge" alt="Portfolio"></a>
