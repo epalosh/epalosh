@@ -1,4 +1,4 @@
-# [𝙷𝚒, 𝙸'𝚖 𝙴𝚝𝚑𝚊𝚗 👋](https://www.ethanpalosh.com)
+[![Hi, I'm Ethan](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=1&pause=0&color=FFFFFF&vCenter=true&width=435&height=50&repeat=false&lines=Hi%2C+I%27m+Ethan+%F0%9F%91%8B)](https://www.ethanpalosh.com)
 
 _I'm a software engineer interested in applied AI and frontier technology for the physical world._
 
