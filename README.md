@@ -1,4 +1,4 @@
-<img width="2560" height="680" alt="08 13 List@2x" src="https://github.com/user-attachments/assets/ae982df5-81a9-4e81-8d86-261114f2791c" />
+<img width="2560" height="680" alt="08 21 List, dark@2x" src="https://github.com/user-attachments/assets/48ad3df0-1d71-4242-9929-a9267683c4d5" />
 
 
 <br>
