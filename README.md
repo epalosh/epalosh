@@ -3,4 +3,4 @@
 - **Now:** Director of Engineering at LavaLab, USC's premier startup incubator
 - **Previously:** Nominal, Microsoft, ForeFlight, NASA
 
-[Visit my website!](https://www.ethanpalosh.com) | [LinkedIn](https://www.linkedin.com/in/ethanpalosh)
+[Portfolio](https://www.ethanpalosh.com) | [LinkedIn](https://www.linkedin.com/in/ethanpalosh)
