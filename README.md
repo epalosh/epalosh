@@ -1,8 +1,6 @@
-## Hi, I'm Ethan 👋
+[![Hi, I'm Ethan](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=2500&pause=1000&color=58A6FF&vCenter=true&width=435&height=50&repeat=false&lines=Hi%2C+I%27m+Ethan+%F0%9F%91%8B)](https://www.ethanpalosh.com)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=58A6FF&width=500&lines=Applied+AI+%E2%86%92+the+physical+world;Building+at+LavaLab+%40+USC)](https://www.ethanpalosh.com)
-
-Software engineer interested in **applied AI** and **frontier technology for the physical world**.
+I'm a software engineer interested in **applied AI** and **frontier technology for the physical world**.
 
 **Now:** Director of Engineering at LavaLab, USC's premier startup incubator  
 **Previously:** Nominal · Microsoft · ForeFlight · NASA
