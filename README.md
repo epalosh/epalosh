@@ -5,7 +5,7 @@
 <br>
 
 <p>
-  <a href="https://www.linkedin.com/in/ethanpalosh"><img align="left" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/ethanpalosh"><img align="right" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://www.ethanpalosh.com"><img align="right" src="https://img.shields.io/badge/Portfolio-E9E9E9?style=for-the-badge" alt="Portfolio"></a>
 </p>
 <br>
