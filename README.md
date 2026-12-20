@@ -1,6 +1,5 @@
-<img width="2560" height="960" alt="09 Logos, dark@2x" src="https://github.com/user-attachments/assets/9caa555f-a48f-4bee-80c7-713e0e3985a7" />
+<img width="2560" height="960" alt="08 Logos@2x" src="https://github.com/user-attachments/assets/2315bcc1-8142-4e32-a383-0764ca7bada8" />
 
-<br>
 <br>
 <br>
 
