@@ -4,7 +4,11 @@ _I'm a software engineer interested in applied AI and frontier technology for th
 
 **Now:** Director of Engineering at LavaLab, USC's premier startup incubator<br>
 **Previously:** Nominal, Microsoft, ForeFlight, NASA
-<br>---<br>
+<br>
+
+---
+
+<br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ethanpalosh)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ffffff?style=for-the-badge)](https://www.ethanpalosh.com)
