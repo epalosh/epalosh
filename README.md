@@ -4,6 +4,8 @@
 <br>
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ethanpalosh)
-[![Portfolio](https://img.shields.io/badge/Portfolio-E9E9E9?style=for-the-badge)](https://www.ethanpalosh.com)
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/ethanpalosh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.ethanpalosh.com"><img src="https://img.shields.io/badge/Portfolio-E9E9E9?style=for-the-badge" alt="Portfolio"></a>
+</p>
