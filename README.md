@@ -2,7 +2,7 @@
 
 I'm a software engineer interested in applied AI and frontier technology for the physical world.
 
-**Now:** _Director of Engineering at LavaLab, USC's premier startup incubator_
+**Now:** _Director of Engineering at LavaLab, USC's premier startup incubator_<br>
 **Previously:** _Nominal, Microsoft, ForeFlight, NASA_
 <br><br>
 
