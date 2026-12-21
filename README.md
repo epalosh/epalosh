@@ -1,7 +1,10 @@
-<img width="2560" height="680" alt="08 21 List, dark@2x" src="https://github.com/user-attachments/assets/48ad3df0-1d71-4242-9929-a9267683c4d5" />
 
+I'm Ethan, a software engineer studying Computer Engineering
+and Computer Science at USC (B.S. & M.S. ’27). Previously
+at Nominal, Microsoft, and ForeFlight.
 
-<br>
+I'm particularly interested in applied AI, robotics, and
+building software for the physical world.
 
 <div>
   <a href="https://www.ethanpalosh.com"><img align="left" src="https://img.shields.io/badge/Portfolio-E9E9E9?style=for-the-badge" alt="Portfolio"></a>
